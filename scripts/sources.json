@@ -1,0 +1,96 @@
+{
+  "siteUrl": "https://applays-dev.github.io/open-glimmer",
+  "repo": "APplays-dev/open-glimmer",
+  "bountyUrl": "https://poidh.xyz/base/bounty/1627",
+  "maxAgeDays": 21,
+  "maxStories": 240,
+  "archiveMax": 900,
+  "ogImageLookupsPerRun": 80,
+  "sources": [
+    {
+      "id": "gnn",
+      "name": "Good News Network",
+      "homepage": "https://www.goodnewsnetwork.org/",
+      "feed": "https://goodnewsnetwork.org/feed/",
+      "tier": "positive",
+      "about": "A news desk that has published only positive news since 1997."
+    },
+    {
+      "id": "ggg",
+      "name": "Good Good Good",
+      "homepage": "https://www.goodgoodgood.co/",
+      "feed": "https://www.goodgoodgood.co/articles/rss.xml",
+      "tier": "positive",
+      "about": "An independent media company that reports on good news and ways to take action."
+    },
+    {
+      "id": "r2bc",
+      "name": "Reasons to be Cheerful",
+      "homepage": "https://reasonstobecheerful.world/",
+      "feed": "https://reasonstobecheerful.world/feed/",
+      "tier": "positive",
+      "about": "A solutions journalism magazine founded by David Byrne."
+    },
+    {
+      "id": "optimist",
+      "name": "The Optimist Daily",
+      "homepage": "https://www.optimistdaily.com/",
+      "feed": "https://optimistdaily.com/feed/",
+      "tier": "filtered",
+      "about": "A solutions-focused daily. Broader stories must pass our good-signal gate."
+    },
+    {
+      "id": "nicenews",
+      "name": "Nice News",
+      "homepage": "https://www.nicenews.com/",
+      "feed": "https://www.nicenews.com/feed/",
+      "tier": "filtered",
+      "about": "A positive news newsletter. Lifestyle and list articles are filtered out."
+    },
+    {
+      "id": "squirrel",
+      "name": "Squirrel News",
+      "homepage": "https://squirrel-news.net/",
+      "feed": "https://squirrel-news.net/feed/",
+      "tier": "positive",
+      "about": "An independent, ad-free magazine that curates solutions stories from around the world."
+    },
+    {
+      "id": "betterindia",
+      "name": "The Better India",
+      "homepage": "https://thebetterindia.com/",
+      "feed": "https://thebetterindia.com/rss",
+      "tier": "positive",
+      "about": "India's largest positive news platform. Recipes, explainers and listicles are filtered out.",
+      "defaultLocation": "IN"
+    },
+    {
+      "id": "goodnewsuk",
+      "name": "Good News for the UK",
+      "homepage": "https://goodnewsforthe.uk/",
+      "feed": "https://goodnewsforthe.uk/feed",
+      "tier": "positive",
+      "about": "A local UK good-news desk. Appeals, notices and roundups are filtered out.",
+      "defaultLocation": "GB"
+    },
+    {
+      "id": "sunnyskyz",
+      "name": "Sunny Skyz",
+      "homepage": "https://www.sunnyskyz.com/",
+      "feed": "https://www.sunnyskyz.com/rss_tebow.php",
+      "tier": "positive",
+      "about": "A feel-good news site focused on kindness, heroes and heartwarming moments."
+    },
+    {
+      "id": "positive",
+      "name": "Positive News",
+      "homepage": "https://www.positive.news/",
+      "feed": "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fwww.positive.news%2Ffeed%2F&count=20",
+      "format": "rss2json",
+      "tier": "positive",
+      "optional": true,
+      "about": "The world's first publication dedicated to quality reporting on what's going right. Fetched through the free rss2json relay because the publisher blocks direct feed readers."
+    }
+  ],
+  "maxPerSource": 26
+}

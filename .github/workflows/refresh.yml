@@ -1,0 +1,57 @@
+name: Refresh good news
+
+on:
+  # Every 30 minutes: rebuild data/stories.json, share pages and the RSS feed
+  # from the free public RSS feeds in scripts/sources.json.
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  # Also refresh right after the pipeline or the site changes.
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_feed.py"
+      - "scripts/sources.json"
+      - "scripts/gazetteer.json"
+      - "scripts/templates/story.html"
+      - "assets/app.js"
+      - "assets/styles.css"
+      - "assets/land-dots.json"
+      - "index.html"
+      - ".github/workflows/refresh.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-good-news
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild the feed from live public sources
+        run: python3 scripts/build_feed.py
+
+      - name: Commit fresh stories and share pages
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data s feed.xml sitemap.xml robots.txt .nojekyll scripts/image-cache.json
+          if git diff --cached --quiet; then
+            echo "Feed is already up to date."
+            exit 0
+          fi
+          git commit -m "chore(feed): refresh good news from live sources"
+          git push

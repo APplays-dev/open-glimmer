@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://applays-dev.github.io/open-glimmer/sitemap.xml

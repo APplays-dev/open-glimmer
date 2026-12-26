@@ -1,0 +1,53 @@
+name: Suggest a newsroom (RSS feed)
+description: Recommend a public good-news publication with a free RSS or Atom feed.
+title: "[Source] "
+labels: ["source suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Open Glimmer only shows stories from newsrooms on its allow-list. To recommend one, send its public feed. Feeds must be free, need no API key or account, and publish original reporting with real bylines and dates.
+  - type: input
+    id: name
+    attributes:
+      label: Newsroom name
+      placeholder: e.g. The Happy Times
+    validations:
+      required: true
+  - type: input
+    id: homepage
+    attributes:
+      label: Homepage URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: feed
+    attributes:
+      label: RSS or Atom feed URL
+      placeholder: https://.../feed/
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: Where does it report from?
+      description: Country or region, if it is a local or regional outlet.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it belong on Open Glimmer?
+      description: What kind of good news does it publish, and how often?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Quick checks
+      options:
+        - label: The feed URL opens without logging in, an API key, or a paid plan.
+          required: true
+        - label: The newsroom publishes original, verifiable reporting (not only reposts or press releases).
+          required: true
+        - label: The site is focused on positive or solutions journalism.
+          required: true

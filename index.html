@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Open Glimmer — Good things are happening. Everywhere.</title>
+<meta name="description" content="Open Glimmer is a living atlas of real, sourced good news from around the world. Positive stories from independent newsrooms, lit up on an interactive globe. No doom. No bait. Free, no account needed.">
+<link rel="canonical" href="https://applays-dev.github.io/open-glimmer/">
+<meta name="theme-color" content="#070B1E">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Open Glimmer">
+<meta property="og:title" content="Open Glimmer — Good things are happening. Everywhere.">
+<meta property="og:description" content="A living atlas of real, sourced good news. Positive stories from independent newsrooms, lit up on an interactive globe. Built for poidh bounty #1627.">
+<meta property="og:url" content="https://applays-dev.github.io/open-glimmer/">
+<meta property="og:image" content="https://applays-dev.github.io/open-glimmer/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Open Glimmer — a glowing globe of good news. Built for poidh bounty #1627.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Open Glimmer — Good things are happening. Everywhere.">
+<meta name="twitter:description" content="A living atlas of real, sourced good news. Positive stories from independent newsrooms, lit up on an interactive globe.">
+<meta name="twitter:image" content="https://applays-dev.github.io/open-glimmer/assets/og.png">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="alternate" type="application/rss+xml" title="Open Glimmer — good news feed" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=2">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Open Glimmer","url":"https://applays-dev.github.io/open-glimmer/","description":"A living atlas of real, sourced good news from around the world.","applicationCategory":"NewsApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isBasedOn":"https://poidh.xyz/base/bounty/1627","license":"https://opensource.org/licenses/MIT"}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#stories">Skip to the stories</a>
+
+<div class="sky" aria-hidden="true">
+  <div class="stars"></div>
+  <div class="orb orb-gold"></div>
+  <div class="orb orb-violet"></div>
+  <div class="orb orb-teal"></div>
+  <div class="grain"></div>
+</div>
+
+<header class="topbar" id="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top" aria-label="Open Glimmer — home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2c.9 6.9 4.2 10.2 11 11-6.8.9-10.1 4.2-11 11-.9-6.8-4.2-10.1-11-11 6.8-.8 10.1-4.1 11-11Z" fill="currentColor"/><circle cx="25.5" cy="24.5" r="2.2" fill="currentColor" opacity=".75"/></svg>
+      <span class="brand-name">Open Glimmer</span>
+    </a>
+    <nav class="topnav" aria-label="Primary">
+      <a href="#stories">Stories</a>
+      <a href="#how">How it works</a>
+      <a href="#contribute">Contribute</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="btn btn-ghost btn-sm jar-btn" id="jarBtn" type="button" aria-pressed="false" title="Stories you saved to your jar">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7C19.5 15.9 12 20.5 12 20.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>
+        <span class="jar-label">My jar</span><span class="count" id="jarCount" hidden>0</span>
+      </button>
+      <button class="btn btn-primary btn-sm" id="glimmerBtn" type="button" title="Take me to a random good thing">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 2.5c.7 5.2 3.2 7.7 8.5 8.5-5.3.8-7.8 3.3-8.5 8.5-.7-5.2-3.2-7.7-8.5-8.5 5.3-.8 7.8-3.3 8.5-8.5Z" fill="currentColor"/><circle cx="19" cy="19" r="2" fill="currentColor" opacity=".8"/></svg>
+        <span>Glimmer me</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- ============================== HERO ============================== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="pulse-dot" aria-hidden="true"></span> A living atlas of good news</p>
+        <h1 id="hero-title" class="reveal">Good things are happening. <em class="grad">Everywhere.</em></h1>
+        <p class="lede reveal">Open Glimmer gathers real, sourced good news from independent newsrooms around the world and lights it up on a living map. No doom. No bait. Just proof that people are awesome.</p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-primary btn-lg" href="#stories">
+            Read today’s stories
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <button class="btn btn-ghost btn-lg" id="heroGlimmer" type="button">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5c.7 5.2 3.2 7.7 8.5 8.5-5.3.8-7.8 3.3-8.5 8.5-.7-5.2-3.2-7.7-8.5-8.5 5.3-.8 7.8-3.3 8.5-8.5Z" fill="currentColor"/></svg>
+            Take me somewhere good
+          </button>
+        </div>
+        <p class="trust reveal" id="trustLine">Real newsrooms · refreshed every 30 minutes · free, no account, no tracking</p>
+      </div>
+
+      <div class="hero-globe reveal">
+        <div class="globe-shell" id="globeShell">
+          <canvas id="globe" role="img" aria-label="Interactive globe showing where today's good news comes from. Drag to spin and select a light to see its stories. The same stories are listed below in The Good Feed."></canvas>
+          <div class="globe-tip" id="globeTip" hidden></div>
+          <div class="globe-loading" id="globeLoading"><span class="spinner" aria-hidden="true"></span> Lighting up the world…</div>
+        </div>
+        <div class="globe-foot">
+          <p class="globe-hint" id="globeHint"><span class="live-dot" aria-hidden="true"></span> Drag to spin · tap a light to see its stories</p>
+          <button class="chip chip-random" id="spinBtn" type="button" title="Spin the globe to a random country with good news">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.6L4 15.5M4 20v-4.5h4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Spin somewhere
+          </button>
+        </div>
+        <div class="globe-stats" role="group" aria-label="Live totals">
+          <div class="gstat"><b id="statCountries">—</b><span>countries lit</span></div>
+          <div class="gstat"><b id="statStories">—</b><span>good stories</span></div>
+          <div class="gstat"><b id="statSources">—</b><span>newsrooms</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== TICKER ============================== -->
+  <div class="ticker" id="ticker" aria-label="Just in">
+    <div class="wrap ticker-inner">
+      <span class="ticker-label"><span class="live-dot" aria-hidden="true"></span> Just in</span>
+      <div class="ticker-viewport"><div class="ticker-track" id="tickerTrack"></div></div>
+    </div>
+  </div>
+
+  <!-- ============================== SPOTLIGHT ============================== -->
+  <section class="spotlight wrap" id="spotlight" aria-labelledby="spotlight-title" hidden>
+    <div class="spotlight-card" id="spotlightCard"></div>
+  </section>
+
+  <!-- ============================== FEED ============================== -->
+  <section class="feed wrap" id="stories" aria-labelledby="feed-title">
+    <header class="section-head reveal">
+      <div>
+        <p class="eyebrow">The Good Feed</p>
+        <h2 id="feed-title">Fresh proof the world is getting better</h2>
+      </div>
+      <p class="section-sub">Every card links to the original reporting. <span class="new-pill" id="newSince" hidden></span></p>
+    </header>
+
+    <div class="controls" role="search" aria-label="Filter stories">
+      <div class="search-row">
+        <label class="search" for="searchInput">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.6-3.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input id="searchInput" type="search" placeholder="Search good things… try “dogs”, “solar” or “Kenya”" autocomplete="off" enterkeyhint="search" aria-label="Search stories">
+          <button id="searchClear" class="search-clear" type="button" aria-label="Clear search" hidden>×</button>
+        </label>
+        <div class="control-selects">
+          <label class="select">
+            <span class="sr-only">Filter by region</span>
+            <select id="regionSelect"><option value="">All regions</option></select>
+          </label>
+          <label class="select">
+            <span class="sr-only">Sort stories</span>
+            <select id="sortSelect">
+              <option value="bright">Brightest first</option>
+              <option value="new">Newest first</option>
+              <option value="old">Oldest first</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div class="chips" id="catChips" role="group" aria-label="Filter by category"></div>
+      <div class="active-filters" id="activeFilters" hidden></div>
+    </div>
+
+    <p class="feed-status" id="feedStatus" role="status" aria-live="polite">Loading the good stuff…</p>
+    <div class="grid" id="feedGrid" aria-busy="true"></div>
+    <div class="empty" id="feedEmpty" hidden>
+      <p class="empty-emoji" aria-hidden="true">🌱</p>
+      <h3>Nothing here… yet.</h3>
+      <p>Try a different word, category or region. Good things are hiding in other corners.</p>
+      <button class="btn btn-primary" id="clearFilters" type="button">Clear all filters</button>
+    </div>
+    <div class="load-more-wrap">
+      <button class="btn btn-ghost btn-lg" id="loadMore" type="button" hidden>Show more good things</button>
+      <p class="end-note" id="endNote" hidden>You’re all caught up. Go do something kind today. <span aria-hidden="true">✨</span></p>
+    </div>
+  </section>
+
+  <!-- ============================== HOW IT WORKS ============================== -->
+  <section class="how" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <div>
+          <p class="eyebrow">Good news you can check</p>
+          <h2 id="how-title">How Open Glimmer keeps the feed clean</h2>
+        </div>
+        <p class="section-sub">No black box. Here is exactly what happens between a newsroom and your screen.</p>
+      </header>
+
+      <div class="promises">
+        <article class="promise reveal">
+          <span class="promise-num">01</span>
+          <div class="promise-icon icon-gold" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3 4.5 6v5.2c0 4.6 3.1 8 7.5 9.8 4.4-1.8 7.5-5.2 7.5-9.8V6L12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.8 12 2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Only good desks</h3>
+          <p>We read a short allow-list of independent newsrooms that report on solutions and good news. Nothing else can enter the feed.</p>
+        </article>
+        <article class="promise reveal">
+          <span class="promise-num">02</span>
+          <div class="promise-icon icon-coral" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 5h16l-6 7v6l-4 2v-8L4 5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>A gate before your eyes</h3>
+          <p>Every headline passes three filters: no doom or outrage, no engagement bait, no filler, listicles or ads. Broader desks must also show a clear good signal in the headline itself.</p>
+        </article>
+        <article class="promise reveal">
+          <span class="promise-num">03</span>
+          <div class="promise-icon icon-sky" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.3 1.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.3-1.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>No invention, ever</h3>
+          <p>Headlines, excerpts, images and links come straight from the publisher’s feed. No AI-written stories, no rewrites, no made-up links. Tap any card to read the original.</p>
+        </article>
+        <article class="promise reveal">
+          <span class="promise-num">04</span>
+          <div class="promise-icon icon-mint" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M20 12a8 8 0 1 1-2.3-5.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Fresh on its own</h3>
+          <p>A scheduled GitHub Action rebuilds the feed every 30 minutes, merges duplicate stories and relights the map. The page stays fast, static and tracker-free.</p>
+        </article>
+      </div>
+
+      <div class="sources-panel reveal" id="sourcesPanel">
+        <div class="sources-head">
+          <div>
+            <h3>The newsrooms in the room</h3>
+            <p id="sourcesStatus" class="sources-status">Checking which newsrooms answered…</p>
+          </div>
+          <div class="filter-stats" id="filterStats" aria-label="What the filters removed at the last refresh"></div>
+        </div>
+        <ul class="sources-list" id="sourcesList"></ul>
+        <p class="sources-note">Country lights are matched automatically from the headline (or the publisher’s region tag), then the excerpt. When a headline names no place, we say so instead of guessing. A light means “reported from there”, not “happened in every corner of it”.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CONTRIBUTE ============================== -->
+  <section class="contribute wrap" id="contribute" aria-labelledby="contribute-title">
+    <header class="section-head reveal">
+      <div>
+        <p class="eyebrow">Pass it on</p>
+        <h2 id="contribute-title">Help the sky get brighter</h2>
+      </div>
+      <p class="section-sub">Open Glimmer is open source and open to your finds. No account needed to browse — ever.</p>
+    </header>
+    <div class="do-grid">
+      <article class="do-card reveal">
+        <div class="do-icon icon-coral" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Found a glimmer?</h3>
+        <p>Send us a link to a real story from a real newsroom. Every suggestion opens as a GitHub issue, gets checked by a human, and can join the feed.</p>
+        <div class="do-actions">
+          <a class="btn btn-primary" id="suggestStory" href="https://github.com/APplays-dev/open-glimmer/issues/new?template=story-suggestion.yml" target="_blank" rel="noopener">Suggest a story <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" id="suggestSource" href="https://github.com/APplays-dev/open-glimmer/issues/new?template=source-suggestion.yml" target="_blank" rel="noopener">Suggest a newsroom</a>
+        </div>
+      </article>
+      <article class="do-card reveal">
+        <div class="do-icon icon-sky" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="6" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="5.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="18.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m8.3 10.8 6.9-4M8.3 13.2l6.9 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </div>
+        <h3>Pass it on</h3>
+        <p>One good story can turn a frown around. Bring a friend to the atlas, or send them the brightest thing you found today.</p>
+        <div class="do-actions">
+          <a class="btn btn-ghost" id="shareX" href="https://twitter.com/intent/tweet" target="_blank" rel="noopener">Share on X</a>
+          <a class="btn btn-ghost" id="shareWhatsApp" href="https://wa.me/" target="_blank" rel="noopener">WhatsApp</a>
+          <button class="btn btn-ghost" id="copySite" type="button">Copy link</button>
+        </div>
+      </article>
+      <article class="do-card reveal">
+        <div class="do-icon icon-mint" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 11a10 10 0 0 1 14 0M8 14.5a6 6 0 0 1 8 0M11 18a2 2 0 0 1 2 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><circle cx="12" cy="20" r="1" fill="currentColor"/></svg>
+        </div>
+        <h3>Make it a habit</h3>
+        <p>Follow the feed in your favourite reader, or bookmark Open Glimmer for a calmer morning scroll. The open-source code is yours to remix.</p>
+        <div class="do-actions">
+          <a class="btn btn-ghost" href="feed.xml" target="_blank" rel="noopener">RSS feed <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="https://github.com/APplays-dev/open-glimmer" target="_blank" rel="noopener">Star on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="bounty-card">
+      <div class="bounty-copy">
+        <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> Built for the poidh bounty</p>
+        <h2>“Build a social feed that only shows good things happening in the world”</h2>
+        <p>Open Glimmer was made for <strong>poidh bounty #1627</strong> by kenny. If this made you smile, you know what to do with the tip jar.</p>
+      </div>
+      <a class="btn btn-primary btn-lg" href="https://poidh.xyz/base/bounty/1627" target="_blank" rel="noopener">View bounty #1627 on poidh <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#top" aria-label="Open Glimmer — back to top">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2c.9 6.9 4.2 10.2 11 11-6.8.9-10.1 4.2-11 11-.9-6.8-4.2-10.1-11-11 6.8-.8 10.1-4.1 11-11Z" fill="currentColor"/><circle cx="25.5" cy="24.5" r="2.2" fill="currentColor" opacity=".75"/></svg>
+          <span class="brand-name">Open Glimmer</span>
+        </a>
+        <p class="footer-tag">Good things are happening everywhere. This is where they light up.</p>
+        <p class="footer-fine" id="footerFine">Open Glimmer is an independent aggregator. Every headline, excerpt and image belongs to the newsroom that published it, and every card links to the original story.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#stories">Today’s stories</a>
+        <a href="#how">How it works &amp; sources</a>
+        <a href="#contribute">Suggest a story</a>
+        <a href="feed.xml">RSS feed</a>
+        <a href="https://github.com/APplays-dev/open-glimmer" target="_blank" rel="noopener">Open-source code <span aria-hidden="true">↗</span></a>
+        <a href="https://poidh.xyz/base/bounty/1627" target="_blank" rel="noopener">poidh bounty #1627 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+    <p class="footer-bottom"><span>No trackers. No cookies. No accounts. Just good news.</span><span id="footerUpdated">Last refreshed —</span></p>
+  </div>
+</footer>
+
+<!-- ============================== STORY DIALOG ============================== -->
+<dialog id="storyDialog" class="story-dialog" aria-labelledby="dlgTitle">
+  <div class="dlg-card">
+    <button class="dlg-close icon-btn" id="dlgClose" type="button" aria-label="Close story">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="dlg-scroll" id="dlgContent"></div>
+  </div>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <div class="noscript">
+    <h2>Open Glimmer needs JavaScript to light up the map.</h2>
+    <p>You can still read the good news: the feed is rebuilt every 30 minutes into a plain RSS file at <a href="feed.xml">feed.xml</a>, and every story page (for example under <code>/s/</code>) works without JavaScript.</p>
+  </div>
+</noscript>
+
+<script src="assets/app.js?v=2" defer></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Local tooling (not needed to run or deploy the site)
+node_modules
+__pycache__/
+*.pyc
+.venv/
+
+# Misc
+.DS_Store
+Thumbs.db
+*.log
+_site/

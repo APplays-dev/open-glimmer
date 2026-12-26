@@ -1,0 +1,68 @@
+name: Suggest a good-news story
+description: Share a real, sourced good-news story that Open Glimmer should consider.
+title: "[Story] "
+labels: ["story suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping Open Glimmer grow. Most stories arrive automatically from the allow-listed newsrooms, so a maintainer reads each suggestion and may add the newsroom's feed instead of adding a single story by hand.
+
+        Please link a real story from a newsroom. No rumors, no product press releases, no appeals, no engagement bait.
+  - type: input
+    id: link
+    attributes:
+      label: Link to the story
+      description: A public URL from the newsroom that reported it.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: headline
+    attributes:
+      label: Headline
+      description: What happened, in one line.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Newsroom
+      description: Who published it?
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Best fit
+      options:
+        - Kindness
+        - Breakthroughs
+        - Planet
+        - Community
+        - Creatures
+        - Culture & Joy
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Where did it happen?
+      description: City and country, if the story says so.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it good news?
+      description: One or two lines. What actually changed or went right?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Quick checks
+      options:
+        - label: The link opens and the newsroom really reported this.
+          required: true
+        - label: It is not an appeal, a product ad, a horoscope, a listicle, or a "you won't believe" tease.
+          required: true
