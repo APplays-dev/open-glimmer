@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://applays-dev.github.io/open-glimmer/</loc><lastmod>2026-12-29</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://applays-dev.github.io/open-glimmer/</loc><lastmod>2026-12-30</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://applays-dev.github.io/open-glimmer/s/bfb301e57e/</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
+  <url><loc>https://applays-dev.github.io/open-glimmer/s/28fdf84077/</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://applays-dev.github.io/open-glimmer/s/b2712e6787/</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://applays-dev.github.io/open-glimmer/s/581b9bbe7e/</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://applays-dev.github.io/open-glimmer/s/d32d07703b/</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
@@ -239,11 +241,11 @@
   <url><loc>https://applays-dev.github.io/open-glimmer/s/cd3716701c/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
   <url><loc>https://applays-dev.github.io/open-glimmer/s/9d724f572b/</loc><lastmod>2026-12-16</lastmod><priority>0.7</priority></url>
   <url><loc>https://applays-dev.github.io/open-glimmer/s/2474572293/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://applays-dev.github.io/open-glimmer/s/43c2bf2249/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://applays-dev.github.io/open-glimmer/s/c344d6c69e/</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://applays-dev.github.io/open-glimmer/s/62dbdda0e0/</loc><lastmod>2026-12-19</lastmod><priority>0.3</priority></url>
   <url><loc>https://applays-dev.github.io/open-glimmer/s/62f6592fb1/</loc><lastmod>2026-12-18</lastmod><priority>0.3</priority></url>
   <url><loc>https://applays-dev.github.io/open-glimmer/s/4844f2484f/</loc><lastmod>2026-12-16</lastmod><priority>0.3</priority></url>
+  <url><loc>https://applays-dev.github.io/open-glimmer/s/43c2bf2249/</loc><lastmod>2026-12-15</lastmod><priority>0.3</priority></url>
+  <url><loc>https://applays-dev.github.io/open-glimmer/s/c344d6c69e/</loc><lastmod>2026-12-15</lastmod><priority>0.3</priority></url>
   <url><loc>https://applays-dev.github.io/open-glimmer/s/e635b89dae/</loc><lastmod>2026-12-15</lastmod><priority>0.3</priority></url>
   <url><loc>https://applays-dev.github.io/open-glimmer/s/0074adf853/</loc><lastmod>2026-12-14</lastmod><priority>0.3</priority></url>
   <url><loc>https://applays-dev.github.io/open-glimmer/s/17536d4048/</loc><lastmod>2026-12-14</lastmod><priority>0.3</priority></url>
